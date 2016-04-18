@@ -17,12 +17,16 @@ Install Ruby by downloading here: http://www.ruby-lang.org/en/downloads/
 6. bower install
 `npm install -g bower`
 `bower install`
-Note: If bower request you version of the library, you just choice option which advices by the project
+Note: If bower request you version of the library, you just choice option which advice by the project
 7. grunt develop
 `grunt develop`
-Note: After finishing this step you can use the Internet Information Services Manager(IIS) for creating a new site then set physical path to folder `client/frontend/deverlop`. Then enjoy it :)
+After finishing this step you can use the Internet Information Services Manager(IIS) for creating a new site then set physical path to folder `client/frontend/dist/deverlop`. Then enjoy it.
+
 # Run unit test
 `grunt karma`
-Note: Open file index.html in the folder `client/frontend/source/grunt_assets/coverage/`
+Open file index.html in the folder `client/frontend/source/grunt_assets/coverage/`
+You will see the statistics of unit test.
 # Build product file
-`grunt release`
+Adjust version in package.json then `grunt release`
+
+It will build 3 versions: develop, full, minified in folder `client/frontend/dist'
