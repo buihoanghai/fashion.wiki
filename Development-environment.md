@@ -34,3 +34,9 @@ Adjust version in package.json then
  `grunt release`
 
 It will build 3 versions: develop, full, minified in folder `client/frontend/dist'
+
+# Help
+
+If you meet any problem just contact with me, I will support you.
+skype: hoanghai_bui2003
+mail: hoanghaibui2003@gmail.com
