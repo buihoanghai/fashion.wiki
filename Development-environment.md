@@ -12,21 +12,25 @@ Install Ruby by downloading here: http://www.ruby-lang.org/en/downloads/
  When you've confirmed you have Ruby installed, run `gem install sass` to install Sass.
 4. Install grunt-cli
 `npm install -g grunt-cli`
-5. npm install
+5. Npm install
 `npm install`
-6. bower install
-`npm install -g bower`
+6. Bower install
+`npm install -g bower` then
 `bower install`
 Note: If bower request you version of the library, you just choice option which advice by the project
-7. grunt develop
+7. Grunt develop
 `grunt develop`
+
 After finishing this step you can use the Internet Information Services Manager(IIS) for creating a new site then set physical path to folder `client/frontend/dist/deverlop`. Then enjoy it.
 
 # Run unit test
 `grunt karma`
+
 Open file index.html in the folder `client/frontend/source/grunt_assets/coverage/`
 You will see the statistics of unit test.
 # Build product file
-Adjust version in package.json then `grunt release`
+Adjust version in package.json then
+
+ `grunt release`
 
 It will build 3 versions: develop, full, minified in folder `client/frontend/dist'
