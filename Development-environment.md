@@ -38,5 +38,7 @@ It will build 3 versions: develop, full, minified in folder `client/frontend/dis
 # Help
 
 If you meet any problem just contact with me, I will support you.
+
 skype: hoanghai_bui2003
+
 mail: hoanghaibui2003@gmail.com
