@@ -1,5 +1,5 @@
 # Introduction
-This is s step by step guide to set up a development environment for the Fashion Store.
+This is step by step guide to set up a development environment for the Fashion Store.
 # Software requirements
 ## Nodejs
 Install Nodejs by downloading here: https://nodejs.org/en/download/
